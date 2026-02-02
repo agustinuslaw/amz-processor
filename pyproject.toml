@@ -1,0 +1,33 @@
+[project]
+name = "amz-processor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ftfy>=6.3.1",
+    "ollama>=0.6.1",
+    "orjson>=3.11.6",
+    "pandas>=3.0.0",
+    "pydantic>=2.12.5",
+    "pydantic-settings>=2.12.0",
+    "rich>=14.3.1",
+    "scikit-learn>=1.8.0",
+    "spacy>=3.8.11",
+    "tqdm>=4.67.2",
+    "typer>=0.21.1",
+    "unidecode>=1.4.0",
+    "yake>=0.6.0",
+]
+
+[project.scripts]
+amzp = "cli:app process"
+
+[dependency-groups]
+dev = [
+    "mypy>=1.19.1",
+    "pandas-stubs>=2.3.3.260113",
+    "pytest>=9.0.2",
+    "pytest-cov>=7.0.0",
+    "ruff>=0.14.14",
+]
